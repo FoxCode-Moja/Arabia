@@ -46,10 +46,13 @@ def عدد_عشوائي(a,b):
     return r.randint(a,b)
 def اختيار_عشوائي(a):
     return r.choice(a)
-def اختيارات_عشوائية(a,c):
-    r.choices(a,c)
-def عشري_عشوائي(a,b):
-    return r.randrange(a,b)
+
+def اختيارات_عشوائية(القائمة, عدد):
+    عدد = int(عدد)                   # تحويل العدد إلى int
+    return r.choices(القائمة, k=عدد) # اختيار عدد عناصر عشوائية
+def عشري_عشوائي(a, b):
+    return r.uniform(a, b)
+
 def ترتيب_عشوائي(قائمة):
     r.shuffle(قائمة)
     return قائمة 

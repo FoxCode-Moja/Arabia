@@ -28,11 +28,11 @@
 📦 التثبيت
 
 
-`pip install arabicutils`
+`pip install arabia`
 
 
 
-``from arabicutils import *``
+``from arabia import *``
 
 # 🧱 ArabicList — قائمة عربية
 

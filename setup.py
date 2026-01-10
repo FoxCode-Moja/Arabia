@@ -8,7 +8,9 @@ setup(
     author="Moja",
     description="مكتبة عربية لتعليم Python للمبتدئين",
     long_description=open("README.md", encoding="utf-8").read(),
-    long_description_content_type="arabia/markdown",
+
+long_description_content_type="text/markdown",
+
     url="https://github.com/FoxCode-Moja/Arabia",
     classifiers=[
         "Programming Language :: Python :: 3",
